@@ -1,0 +1,50 @@
+{
+  "LifeBench": {
+    "p01": "fenghaoran",
+    "p02": "lumingqiang",
+    "p03": "maxiulan",
+    "p04": "yuxiaowen",
+    "p05": "yuxiaowei",
+    "p06": "yemingxuan",
+    "p07": "songyajing",
+    "p08": "sunyuwei",
+    "p09": "yinhao",
+    "p10": "leimingxuan"
+  },
+  "Mem-PAL": {
+    "p01": "0057",
+    "p02": "0014",
+    "p03": "0058",
+    "p04": "0021",
+    "p05": "0020",
+    "p06": "0098",
+    "p07": "0004",
+    "p08": "0018",
+    "p09": "0009",
+    "p10": "0006"
+  },
+  "DynamicMem": {
+    "p01": "005_user_005",
+    "p02": "008_user_008",
+    "p03": "009_user_009",
+    "p04": "001_user_001",
+    "p05": "002_user_002",
+    "p06": "004_user_004",
+    "p07": "006_user_006",
+    "p08": "010_user_010",
+    "p09": "003_user_003",
+    "p10": "007_user_007"
+  },
+  "RHELM": {
+    "p01": "David_Reyes",
+    "p02": "Martin_Keller",
+    "p03": "Jonas_Richter",
+    "p04": "Dr._Elena_Markovic",
+    "p05": "David_R._Ellis",
+    "p06": "Justice_Arvind_Prakash_Mehra",
+    "p07": "Dr._Marcus_Ellison",
+    "p08": "Dr._Elias_Romero",
+    "p09": "Dr._Alastair_McEwan",
+    "p10": "Elena_Morales"
+  }
+}

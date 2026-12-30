@@ -1,0 +1,260 @@
+{
+  "direct": {
+    "LifeBench": {
+      "p01": [
+        true,
+        8.0,
+        8,
+        9
+      ],
+      "p02": [
+        true,
+        8.0,
+        8,
+        9
+      ],
+      "p03": [
+        true,
+        8.0,
+        8,
+        7
+      ],
+      "p04": [
+        true,
+        8.0,
+        8,
+        9
+      ],
+      "p05": [
+        true,
+        8.0,
+        8,
+        8
+      ],
+      "p06": [
+        true,
+        8.0,
+        8,
+        9
+      ],
+      "p07": [
+        true,
+        8.0,
+        8,
+        8
+      ],
+      "p08": [
+        true,
+        8.0,
+        8,
+        7
+      ],
+      "p09": [
+        true,
+        7.8,
+        8,
+        8
+      ],
+      "p10": [
+        true,
+        8.0,
+        8,
+        8
+      ]
+    },
+    "Mem-PAL": {
+      "p01": [
+        true,
+        7.8,
+        8,
+        8
+      ],
+      "p02": [
+        true,
+        7.6,
+        7,
+        9
+      ],
+      "p03": [
+        true,
+        7.6,
+        7,
+        8
+      ],
+      "p04": [
+        true,
+        7.4,
+        7,
+        9
+      ],
+      "p05": [
+        true,
+        6.8,
+        7,
+        9
+      ],
+      "p06": [
+        true,
+        7.4,
+        7,
+        9
+      ],
+      "p07": [
+        true,
+        7.4,
+        7,
+        9
+      ],
+      "p08": [
+        true,
+        7.8,
+        8,
+        9
+      ],
+      "p09": [
+        true,
+        7.6,
+        7,
+        9
+      ],
+      "p10": [
+        true,
+        7.6,
+        8,
+        9
+      ]
+    },
+    "DynamicMem": {
+      "p01": [
+        true,
+        7.6,
+        7,
+        9
+      ],
+      "p02": [
+        true,
+        7.2,
+        7,
+        9
+      ],
+      "p03": [
+        true,
+        7.2,
+        7,
+        9
+      ],
+      "p04": [
+        true,
+        7.8,
+        7,
+        9
+      ],
+      "p05": [
+        true,
+        7.0,
+        7,
+        9
+      ],
+      "p06": [
+        true,
+        7.6,
+        7,
+        9
+      ],
+      "p07": [
+        true,
+        7.6,
+        7,
+        9
+      ],
+      "p08": [
+        true,
+        7.2,
+        7,
+        8
+      ],
+      "p09": [
+        true,
+        7.0,
+        7,
+        9
+      ],
+      "p10": [
+        true,
+        7.0,
+        7,
+        9
+      ]
+    },
+    "RHELM": {
+      "p05": [
+        false,
+        7.8,
+        7,
+        9
+      ]
+    }
+  },
+  "pairwise": [
+    {
+      "sources": [
+        "LifeBench",
+        "Mem-PAL"
+      ],
+      "winners": [
+        [
+          "LifeBench",
+          "LifeBench"
+        ],
+        [
+          "LifeBench",
+          "LifeBench"
+        ],
+        [
+          "Mem-PAL",
+          "Mem-PAL"
+        ]
+      ]
+    },
+    {
+      "sources": [
+        "LifeBench",
+        "DynamicMem"
+      ],
+      "winners": [
+        [
+          "LifeBench",
+          "LifeBench"
+        ],
+        [
+          "LifeBench",
+          "LifeBench"
+        ],
+        [
+          "LifeBench",
+          "DynamicMem"
+        ]
+      ]
+    },
+    {
+      "sources": [
+        "Mem-PAL",
+        "DynamicMem"
+      ],
+      "winners": [
+        [
+          "Mem-PAL",
+          "Mem-PAL"
+        ],
+        [
+          "Mem-PAL",
+          "tie"
+        ],
+        [
+          "Mem-PAL",
+          "DynamicMem"
+        ]
+      ]
+    }
+  ]
+}
